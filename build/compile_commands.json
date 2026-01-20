@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/carso/Desktop/cs@personal/C++/mgrep/build",
+  "command": "C:\\PROGRA~1\\LLVM\\bin\\CLANG_~1.EXE -IC:/Users/carso/Desktop/cs@personal/C++/mgrep/scanlib -isystem C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/vcpkg_installed/x64-windows/include -O0 -g -Xclang -gcodeview -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\imgrep.dir\\src\\main.cpp.obj -c C:\\Users\\carso\\Desktop\\cs@personal\\C++\\mgrep\\src\\main.cpp",
+  "file": "C:/Users/carso/Desktop/cs@personal/C++/mgrep/src/main.cpp",
+  "output": "C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/CMakeFiles/imgrep.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/carso/Desktop/cs@personal/C++/mgrep/build",
+  "command": "C:\\PROGRA~1\\LLVM\\bin\\CLANG_~1.EXE -DCONFIG_PATH=\\\"C:/Users/carso/Desktop/cs@personal/C++/mgrep/config/config.json\\\" -DDATA_PATH=\\\"C:/Users/carso/Desktop/cs@personal/C++/mgrep/data\\\" -IC:/Users/carso/Desktop/cs@personal/C++/mgrep/scanlib -isystem C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/vcpkg_installed/x64-windows/include -O0 -g -Xclang -gcodeview -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\scanlib.dir\\scanlib\\dir_scanner.cpp.obj -c C:\\Users\\carso\\Desktop\\cs@personal\\C++\\mgrep\\scanlib\\dir_scanner.cpp",
+  "file": "C:/Users/carso/Desktop/cs@personal/C++/mgrep/scanlib/dir_scanner.cpp",
+  "output": "C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/CMakeFiles/scanlib.dir/scanlib/dir_scanner.cpp.obj"
+},
+{
+  "directory": "C:/Users/carso/Desktop/cs@personal/C++/mgrep/build",
+  "command": "C:\\PROGRA~1\\LLVM\\bin\\CLANG_~1.EXE -DCONFIG_PATH=\\\"C:/Users/carso/Desktop/cs@personal/C++/mgrep/config/config.json\\\" -DDATA_PATH=\\\"C:/Users/carso/Desktop/cs@personal/C++/mgrep/data\\\" -IC:/Users/carso/Desktop/cs@personal/C++/mgrep/scanlib -isystem C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/vcpkg_installed/x64-windows/include -O0 -g -Xclang -gcodeview -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\scanlib.dir\\scanlib\\indexer.cpp.obj -c C:\\Users\\carso\\Desktop\\cs@personal\\C++\\mgrep\\scanlib\\indexer.cpp",
+  "file": "C:/Users/carso/Desktop/cs@personal/C++/mgrep/scanlib/indexer.cpp",
+  "output": "C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/CMakeFiles/scanlib.dir/scanlib/indexer.cpp.obj"
+}
+]
