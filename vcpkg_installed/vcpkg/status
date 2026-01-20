@@ -1,0 +1,33 @@
+Package: vcpkg-cmake-config
+Version: 2024-05-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: b04208f2aab7c6a8c5ee060177da7f665b2a0dfca4fb0db019801af0db340d80
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2024-04-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 1c71d72a57f8efe1536831041bbb6aea858b9a25dc0bf3e2c28634874492e5d9
+Status: install ok installed
+
+Package: fmt
+Version: 12.1.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: c6241ba6a1eef7effda09af4d0b907e197846b6a5f6708678952dd52716b6be3
+Description: {fmt} is an open-source formatting library providing a fast and safe alternative to C stdio and C++ iostreams.
+Status: install ok installed
+
+Package: nlohmann-json
+Version: 3.12.0
+Port-Version: 2
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 2874b19467fb55ea9faa798f8715275c23161581ef4c1395a40c1d4980094207
+Description: JSON for Modern C++
+Status: install ok installed
+
