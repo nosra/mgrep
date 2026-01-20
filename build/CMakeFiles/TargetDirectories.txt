@@ -1,4 +1,0 @@
-C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/CMakeFiles/imgrep.dir
-C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/CMakeFiles/scanlib.dir
-C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/CMakeFiles/edit_cache.dir
-C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/CMakeFiles/rebuild_cache.dir
