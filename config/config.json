@@ -1,0 +1,48 @@
+{
+  "ues_git_ignore" : "false",
+  "consider_ignored_directories" : "true",
+  "ignored_directories" : [
+    ".vite",
+    "vcpkg_installed",
+    "build"
+  ],
+  "ignored_words" : [
+    "the", 
+    "and", 
+    "for", 
+    "that", 
+    "this", 
+    "was",
+    "with", 
+    "you", 
+    "are",
+    "but", 
+    "not", 
+    "what", 
+    "all",
+    "were", 
+    "when", 
+    "can", 
+    "your", 
+    "use",
+    "include", 
+    "return", 
+    "class", 
+    "void", 
+    "int", 
+    "double", 
+    "float", 
+    "char", 
+    "bool", 
+    "const", 
+    "static", 
+    "public", 
+    "private", 
+    "protected", 
+    "using", 
+    "namespace", 
+    "std"
+  ] 
+}
+
+
