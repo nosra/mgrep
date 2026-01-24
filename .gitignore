@@ -28,7 +28,9 @@ vcpkg-manifest-install.log
 ## Manifest Mode
 vcpkg_installed/
 
-# custom folder for data
-data
+# custom ignores
+data/*
+!data/.gitkeep
+build
 
 # End of https://www.toptal.com/developers/gitignore/api/cmake,vcpkg
