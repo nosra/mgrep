@@ -51,6 +51,7 @@ build cmake_object_order_depends_target_imgrep: phony || cmake_object_order_depe
 
 build CMakeFiles/imgrep.dir/src/main.cpp.obj: CXX_COMPILER__imgrep_unscanned_Debug C$:/Users/carso/Desktop/cs@personal/C++/mgrep/src/main.cpp || cmake_object_order_depends_target_imgrep
   CONFIG = Debug
+  DEFINES = -DCONFIG_PATH=\"C:/Users/carso/Desktop/cs@personal/C++/mgrep/config/config.json\"
   DEP_FILE = CMakeFiles\imgrep.dir\src\main.cpp.obj.d
   FLAGS = -O0 -g -Xclang -gcodeview -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd
   INCLUDES = -IC:/Users/carso/Desktop/cs@personal/C++/mgrep/scanlib -isystem C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/vcpkg_installed/x64-windows/include

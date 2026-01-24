@@ -1,14 +1,10 @@
 # ninja log v7
-23	1055	7903062786109309	CMakeFiles/scanlib.dir/scanlib/indexer.cpp.obj	4b5d936cfecebe6b
-6	3203	7905760899126697	CMakeFiles/scanlib.dir/scanlib/dir_scanner.cpp.obj	84cc443d86881f9e
-3203	3434	7905760931021314	scanlib.lib	cc45182a617959fc
-29	1447	7903084839006692	CMakeFiles/imgrep.dir/src/main.cpp.obj	87983b576ec9bd0
-3434	4939	7905760933388106	imgrep.exe	99ad108d10a9a45a
-16	2299	7905768341952300	build.ninja	320c8c316d23a95
-16	2299	7905768341867934	C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/cmake_install.cmake	320c8c316d23a95
-6	3763	7905769601966459	CMakeFiles/scanlib.dir/scanlib/dir_scanner.cpp.obj	84cc443d86881f9e
-3765	4044	7905769639616028	scanlib.lib	cc45182a617959fc
-4044	5605	7905769642398707	imgrep.exe	99ad108d10a9a45a
-110	9742	7905774054108460	CMakeFiles/scanlib.dir/scanlib/dir_scanner.cpp.obj	84cc443d86881f9e
-9744	10061	7905774150467339	scanlib.lib	cc45182a617959fc
-10061	12013	7905774153637247	imgrep.exe	99ad108d10a9a45a
+43	1126	7909089330244902	CMakeFiles/scanlib.dir/scanlib/indexer.cpp.obj	4b5d936cfecebe6b
+24	2259	7909172483529171	CMakeFiles/scanlib.dir/scanlib/dir_scanner.cpp.obj	84cc443d86881f9e
+2259	2310	7909172505882711	scanlib.lib	cc45182a617959fc
+18	1595	7909191602556104	CMakeFiles/imgrep.dir/src/main.cpp.obj	87983b576ec9bd0
+1595	2081	7909191618336529	imgrep.exe	99ad108d10a9a45a
+16	2299	7909197512903907	build.ninja	320c8c316d23a95
+16	2299	7909197512865062	C:/Users/carso/Desktop/cs@personal/C++/mgrep/build/cmake_install.cmake	320c8c316d23a95
+17	1971	7909197834223698	CMakeFiles/imgrep.dir/src/main.cpp.obj	f397ffa0bd22308d
+1981	2485	7909197853863333	imgrep.exe	99ad108d10a9a45a

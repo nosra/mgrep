@@ -1,9 +1,11 @@
 {
-	"archive" : {},
 	"artifacts" : 
 	[
 		{
-			"path" : "scanlib.lib"
+			"path" : "imgrep.exe"
+		},
+		{
+			"path" : "imgrep.pdb"
 		}
 	],
 	"backtrace" : 2,
@@ -11,12 +13,13 @@
 	{
 		"commands" : 
 		[
-			"_add_library",
-			"add_library",
+			"_add_executable",
+			"add_executable",
 			"target_link_libraries",
+			"add_custom_command",
 			"target_compile_definitions",
-			"target_sources",
-			"target_compile_features"
+			"target_compile_features",
+			"target_sources"
 		],
 		"files" : 
 		[
@@ -31,37 +34,43 @@
 			{
 				"command" : 1,
 				"file" : 1,
-				"line" : 23,
+				"line" : 14,
 				"parent" : 0
 			},
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 653,
+				"line" : 612,
 				"parent" : 1
 			},
 			{
 				"command" : 2,
 				"file" : 1,
-				"line" : 46,
+				"line" : 57,
 				"parent" : 0
 			},
 			{
 				"command" : 3,
-				"file" : 1,
-				"line" : 37,
-				"parent" : 0
+				"file" : 0,
+				"line" : 626,
+				"parent" : 1
 			},
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 24,
+				"line" : 20,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 1,
-				"line" : 43,
+				"line" : 25,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 1,
+				"line" : 15,
 				"parent" : 0
 			}
 		]
@@ -75,7 +84,7 @@
 	[
 		{
 			"backtrace" : 3,
-			"id" : "nlohmann_json::nlohmann_json::@6890427a1f51a3e7e1df"
+			"id" : "scanlib::@6890427a1f51a3e7e1df"
 		}
 	],
 	"compileGroups" : 
@@ -90,18 +99,14 @@
 			"defines" : 
 			[
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"define" : "CONFIG_PATH=\"C:/Users/carso/Desktop/cs@personal/C++/mgrep/config/config.json\""
-				},
-				{
-					"backtrace" : 4,
-					"define" : "DATA_PATH=\"C:/Users/carso/Desktop/cs@personal/C++/mgrep/data\""
 				}
 			],
 			"includes" : 
 			[
 				{
-					"backtrace" : 5,
+					"backtrace" : 3,
 					"path" : "C:/Users/carso/Desktop/cs@personal/C++/mgrep/scanlib"
 				},
 				{
@@ -122,47 +127,62 @@
 			},
 			"sourceIndexes" : 
 			[
-				0,
-				1
+				0
 			]
 		}
 	],
-	"fileSets" : 
-	[
-		{
-			"baseDirectories" : 
-			[
-				"scanlib"
-			],
-			"name" : "HEADERS",
-			"type" : "HEADERS",
-			"visibility" : "PUBLIC"
-		}
-	],
-	"id" : "scanlib::@6890427a1f51a3e7e1df",
-	"interfaceCompileDependencies" : 
+	"dependencies" : 
 	[
 		{
 			"backtrace" : 3,
-			"id" : "nlohmann_json::nlohmann_json::@6890427a1f51a3e7e1df"
+			"id" : "scanlib::@6890427a1f51a3e7e1df"
 		}
 	],
-	"interfaceLinkLibraries" : 
-	[
-		{
-			"backtrace" : 3,
-			"id" : "nlohmann_json::nlohmann_json::@6890427a1f51a3e7e1df"
-		}
-	],
+	"id" : "imgrep::@6890427a1f51a3e7e1df",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-O0 -g -Xclang -gcodeview -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-Xlinker /subsystem:console",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-fuse-ld=lld-link",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "scanlib.lib",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -loldnames",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
 	"linkLibraries" : 
 	[
 		{
 			"backtrace" : 3,
-			"id" : "nlohmann_json::nlohmann_json::@6890427a1f51a3e7e1df"
+			"id" : "scanlib::@6890427a1f51a3e7e1df"
 		}
 	],
-	"name" : "scanlib",
-	"nameOnDisk" : "scanlib.lib",
+	"name" : "imgrep",
+	"nameOnDisk" : "imgrep.exe",
+	"orderDependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "imgrep::@6890427a1f51a3e7e1df"
+		}
+	],
 	"paths" : 
 	{
 		"build" : ".",
@@ -174,57 +194,30 @@
 			"name" : "Source Files",
 			"sourceIndexes" : 
 			[
-				0,
-				1
+				0
 			]
 		},
 		{
 			"name" : "",
 			"sourceIndexes" : 
 			[
-				2
-			]
-		},
-		{
-			"name" : "Header Files",
-			"sourceIndexes" : 
-			[
-				3,
-				4
+				1
 			]
 		}
 	],
 	"sources" : 
 	[
 		{
-			"backtrace" : 5,
+			"backtrace" : 7,
 			"compileGroupIndex" : 0,
-			"path" : "scanlib/dir_scanner.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 5,
-			"compileGroupIndex" : 0,
-			"path" : "scanlib/indexer.cpp",
+			"path" : "src/main.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 3,
 			"path" : "build/vcpkg_installed/x64-windows/share/nlohmann_json/nlohmann_json.natvis",
 			"sourceGroupIndex" : 1
-		},
-		{
-			"backtrace" : 5,
-			"fileSetIndex" : 0,
-			"path" : "scanlib/dir_scanner.hpp",
-			"sourceGroupIndex" : 2
-		},
-		{
-			"backtrace" : 5,
-			"fileSetIndex" : 0,
-			"path" : "scanlib/indexer.hpp",
-			"sourceGroupIndex" : 2
 		}
 	],
-	"type" : "STATIC_LIBRARY"
+	"type" : "EXECUTABLE"
 }
