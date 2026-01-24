@@ -17,6 +17,11 @@ target_sources(imgrep
     src/main.cpp
 )
 
+target_compile_definitions(imgrep
+  PRIVATE
+    "CONFIG_PATH=\"${CONFIG_DIR}\""
+)
+
 target_compile_features(imgrep PRIVATE cxx_std_20)
 
 # composing a library
