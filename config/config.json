@@ -4,7 +4,9 @@
   "ignored_directories" : [
     ".vite",
     "vcpkg_installed",
-    "build"
+    "build",
+    ".github",
+    "target"
   ],
   "ignored_words" : [
     "the", 
