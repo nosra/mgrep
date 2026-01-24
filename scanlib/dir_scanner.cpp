@@ -10,7 +10,6 @@
 #include <queue>
 #include <mutex>
 
-
 // package manager stuff
 #include <nlohmann/json.hpp>
 using json = nlohmann::json;
