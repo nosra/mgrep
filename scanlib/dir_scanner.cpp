@@ -95,7 +95,7 @@ void Dict_scanner::worker_batch(size_t batch_size) {
                     } else {
                         if (!word.empty()) {
                             if (word.length() >= 3 && !isdigit(word[0]) && !STOP_WORDS.contains(word)) {
-                                // storing the index instead of a string
+                                // storing the index instead of a string, and the line count
                                 local_part.map[word].emplace_back(file_idx, line_cnt);
                             }
                             word.clear();
@@ -159,7 +159,7 @@ bool Dict_scanner::scan_dict_batch(const filesystem::path& root, size_t batch_si
         }
     }
 
-    // if at the conclusion of our recursive loop, we're not done with the batch, alert the worker threads
+    // if at the conclusion of our recursive loop, we're not done with the batch, offload the extra work to a different thread
     if (!current_batch.empty()) {
         {
             lock_guard<mutex> lock(work_mutex);
@@ -183,6 +183,7 @@ bool Dict_scanner::serialize_dict() const {
     ofstream out(dir_path / "tree", ios_base::binary);
     ofstream idx(dir_path / "index", ios_base::binary);
 
+    // start by writing out the root directory
     const uint32_t root_len = static_cast<uint32_t>(this->root.size());
     out.write(reinterpret_cast<const char*>(&root_len), sizeof(root_len));
     out.write(this->root.data(), root_len);
@@ -190,7 +191,9 @@ bool Dict_scanner::serialize_dict() const {
     // collecting all unique keys
     vector<string> all_keys;
     size_t total_size = 0;
-    for(const auto& part : partitions) total_size += part.map.size();
+    for(const auto& part : partitions) 
+        total_size += part.map.size();
+    
     all_keys.reserve(total_size);
 
     for (const auto& part : partitions) {
@@ -199,6 +202,7 @@ bool Dict_scanner::serialize_dict() const {
         }
     }
 
+    // sorting keys
     sort(all_keys.begin(), all_keys.end());
     auto last = unique(all_keys.begin(), all_keys.end());
     all_keys.erase(last, all_keys.end());
@@ -327,6 +331,7 @@ bool Dict_scanner::search(string key) const{
     return false;
   }
 
+  // money shot
   in.seekg(index);
 
   uint32_t key_len;
@@ -349,11 +354,13 @@ bool Dict_scanner::search(string key) const{
     uint32_t tup_line;
     in.read(reinterpret_cast<char*>(&tup_line), sizeof(tup_line));
 
-    output_buffer += root;
-    output_buffer += '\\';
-    output_buffer += tup_string_data;
+    // fixing the double backslash
+    // windows seems to handle concatenation weird
+    filesystem::path p = filesystem::path(root) / tup_string_data;
+
+    output_buffer += p.string();
     output_buffer += ':';
-    output_buffer += std::to_string(tup_line);
+    output_buffer += to_string(tup_line);
     output_buffer += '\n';
   }
   cout << output_buffer;
