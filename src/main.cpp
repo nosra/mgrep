@@ -83,7 +83,7 @@ int main(int argc, char* argv[]){
 
     // spliting work so each thread visits the queue around 4 times
     std::cout << "[+] estimating file size..." << std::endl;
-    size_t batch_size = total_files / (nthreads * 2);
+    size_t batch_size = total_files / (nthreads * 4);
     batch_size = std::clamp(batch_size, (size_t)100, (size_t)5000);
 
     // if directory is tiny, force batch_size to 1 to try and use threads
@@ -122,6 +122,7 @@ int main(int argc, char* argv[]){
     // scanner.query_dict(choice);
   } else {
     // usage() would go here
+    std::cout << USAGE << std::endl;
   }
 
   return 0;
